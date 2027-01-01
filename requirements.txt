@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+matplotlib
+lightgbm==4.7.0
+statsforecast==1.7.6
+pulp
